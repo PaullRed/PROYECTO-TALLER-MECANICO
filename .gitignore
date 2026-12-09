@@ -1,0 +1,6 @@
+*.o
+*.d
+*.exe
+backups/
+*.test
+backup_*/
