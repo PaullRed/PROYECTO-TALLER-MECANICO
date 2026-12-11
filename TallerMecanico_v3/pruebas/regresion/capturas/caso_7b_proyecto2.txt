@@ -1,0 +1,45 @@
+
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- MANTENIMIENTO DEL SISTEMA ---
+1. Verificar integridad de archivos
+2. Crear respaldo (Backup)
+0. Volver
+Seleccione una opcion: ROTO: Orden #11 apunta al vehiculo ID 9 (no existe en vehiculos.bin)
+
+REPORTE DE INTEGRIDAD DEL SISTEMA
+Vehiculos verificados : 8
+Mecanicos verificados : 4
+Repuestos verificados: 12
+Ordenes verificadas   : 11
+Problemas encontrados : 1
+Estado: SISTEMA CON ERRORES
+
+--- MANTENIMIENTO DEL SISTEMA ---
+1. Verificar integridad de archivos
+2. Crear respaldo (Backup)
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+Saliendo del sistema...

@@ -1,0 +1,161 @@
+
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa (6-7 caracteres alfanumericos): Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Guardar vehiculo (S/N): Vehiculo registrado con ID 9.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa (6-7 caracteres alfanumericos): Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Guardar vehiculo (S/N): Vehiculo registrado con ID 10.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa (6-7 caracteres alfanumericos): Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Guardar vehiculo (S/N): Vehiculo registrado con ID 11.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: 
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: Nombre completo: Cedula: Especialidad (MOTOR, FRENOS, ELECTRICIDAD, SUSPENSION, GENERAL): Fecha de ingreso (AAAA-MM-DD): Mecanico registrado con ID 5.
+
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: Nombre completo: Cedula: Especialidad (MOTOR, FRENOS, ELECTRICIDAD, SUSPENSION, GENERAL): Fecha de ingreso (AAAA-MM-DD): Mecanico registrado con ID 6.
+
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: 
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+--- INVENTARIO DE REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto por ID, codigo o nombre
+3. Registrar entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos activos
+0. Volver
+Seleccione una opcion: Codigo: Nombre: Marca: Precio: Stock inicial: Stock minimo: Repuesto registrado con ID 13.
+
+--- INVENTARIO DE REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto por ID, codigo o nombre
+3. Registrar entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos activos
+0. Volver
+Seleccione una opcion: Codigo: Nombre: Marca: Precio: Stock inicial: Stock minimo: Repuesto registrado con ID 14.
+
+--- INVENTARIO DE REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto por ID, codigo o nombre
+3. Registrar entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos activos
+0. Volver
+Seleccione una opcion: Codigo: Nombre: Marca: Precio: Stock inicial: Stock minimo: Repuesto registrado con ID 15.
+
+--- INVENTARIO DE REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto por ID, codigo o nombre
+3. Registrar entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos activos
+0. Volver
+Seleccione una opcion: Codigo: Nombre: Marca: Precio: Stock inicial: Stock minimo: Repuesto registrado con ID 16.
+
+--- INVENTARIO DE REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto por ID, codigo o nombre
+3. Registrar entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos activos
+0. Volver
+Seleccione una opcion: 
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+Saliendo del sistema...

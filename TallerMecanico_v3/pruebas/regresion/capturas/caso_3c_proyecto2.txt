@@ -1,0 +1,67 @@
+
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- ORDENES DE SERVICIO ---
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+0. Volver
+Seleccione una opcion: ID de la orden: 
+========================================
+          ORDEN DE SERVICIO #1
+========================================
+Estado     : CERRADA
+Apertura   : 2026-11-15
+Cierre     : 2026-11-16
+Vehiculo   : AB123CD - Toyota Corolla 2018 (66000 km)
+Dueno      : Carlos Mendez
+Mecanico   : Jose Perez (MOTOR)
+Falla      : Revision general y cambio de consumibles
+----------------------------------------
+Codigo    Repuesto                   Cant    P.Unit     Total
+----------------------------------------
+REP-001   Filtro de aceite              3     14.50     43.50
+REP-003   Bujias iridio (juego)         1     28.00     28.00
+REP-004   Bateria 12V 800A              1     95.00     95.00
+----------------------------------------
+                             Repuestos: $    166.50
+                          Mano de obra: $     50.00
+                                 TOTAL: $    216.50
+========================================
+
+
+--- ORDENES DE SERVICIO ---
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+Saliendo del sistema...

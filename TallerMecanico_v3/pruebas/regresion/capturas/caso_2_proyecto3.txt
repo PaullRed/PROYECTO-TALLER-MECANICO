@@ -1,0 +1,133 @@
+
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa (6-7 caracteres alfanumericos): Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Guardar vehiculo (S/N): Vehiculo registrado con ID 1.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa (6-7 caracteres alfanumericos): Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Guardar vehiculo (S/N): Vehiculo registrado con ID 2.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa (6-7 caracteres alfanumericos): Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Guardar vehiculo (S/N): Vehiculo registrado con ID 3.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa (6-7 caracteres alfanumericos): Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Guardar vehiculo (S/N): Vehiculo registrado con ID 4.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa (6-7 caracteres alfanumericos): Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Guardar vehiculo (S/N): Vehiculo registrado con ID 5.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa (6-7 caracteres alfanumericos): Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Guardar vehiculo (S/N): Vehiculo registrado con ID 6.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: ID del vehiculo a eliminar: Baja logica realizada.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Buscar por 1.ID  2.Placa  3.Propietario parcial: ID: ID: 5 [ACTIVO]
+Placa: CU2005
+Marca: Hyundai
+Modelo: Elantra
+Anio: 2020
+Kilometraje: 40000 km
+Propietario: Cliente Cinco
+Cedula: V-11111115
+Telefono: 0414-0000005
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Buscar por 1.ID  2.Placa  3.Propietario parcial: ID: ID: 3 [ELIMINADO]
+Placa: CU2003
+Marca: Nissan
+Modelo: Versa
+Anio: 2018
+Kilometraje: 60000 km
+Propietario: Cliente Tres
+Cedula: V-11111113
+Telefono: 0414-0000003
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: 
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+Saliendo del sistema...

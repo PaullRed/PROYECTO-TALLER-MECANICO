@@ -1,0 +1,236 @@
+
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario (parcial)
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: 
+--- LISTADO DE VEHICULOS ACTIVOS ---
+--------------------
+ID: 1
+Placa: AB123CD
+Marca: Toyota
+Modelo: Corolla
+Anio: 2018
+Kilometraje: 65000
+Propietario: Carlos Mendez
+Cedula: V-18452100
+Telefono: 0414-5550101
+--------------------
+ID: 2
+Placa: EF456GH
+Marca: Chevrolet
+Modelo: Aveo
+Anio: 2015
+Kilometraje: 92000
+Propietario: Maria Rondón
+Cedula: V-20114890
+Telefono: 0424-5550102
+--------------------
+ID: 3
+Placa: IJ789KL
+Marca: Ford
+Modelo: Fiesta
+Anio: 2019
+Kilometraje: 48000
+Propietario: Jose Chirinos
+Cedula: V-16987321
+Telefono: 0412-5550103
+--------------------
+ID: 4
+Placa: MN012OP
+Marca: Hyundai
+Modelo: Tucson
+Anio: 2021
+Kilometraje: 31000
+Propietario: Laura Fuenmayor
+Cedula: V-22345987
+Telefono: 0416-5550104
+--------------------
+ID: 5
+Placa: QR345ST
+Marca: Nissan
+Modelo: Sentra
+Anio: 2017
+Kilometraje: 78000
+Propietario: Carlos Urdaneta
+Cedula: V-19002341
+Telefono: 0414-5550105
+--------------------
+ID: 6
+Placa: UV678WX
+Marca: Kia
+Modelo: Rio
+Anio: 2020
+Kilometraje: 54000
+Propietario: Elena Briceño
+Cedula: V-24876123
+Telefono: 0424-5550106
+--------------------
+ID: 7
+Placa: YZ901AB
+Marca: Jeep
+Modelo: Cherokee
+Anio: 2016
+Kilometraje: 110000
+Propietario: Andres Villalobos
+Cedula: V-15678432
+Telefono: 0412-5550107
+--------------------
+ID: 8
+Placa: CD234EF
+Marca: Mazda
+Modelo: 3
+Anio: 2022
+Kilometraje: 22500
+Propietario: Sofia Morales
+Cedula: V-26123789
+Telefono: 0416-5550108
+--------------------
+ID: 9
+Placa: PRU101
+Marca: Toyota
+Modelo: Yaris
+Anio: 2018
+Kilometraje: 50000
+Propietario: Carlos Silva
+Cedula: V-18111222
+Telefono: 0414-1112222
+--------------------
+ID: 10
+Placa: PRU102
+Marca: Ford
+Modelo: Fiesta
+Anio: 2019
+Kilometraje: 42000
+Propietario: Ana Gomez
+Cedula: V-19222333
+Telefono: 0424-2223333
+--------------------
+ID: 11
+Placa: PRU103
+Marca: Chevrolet
+Modelo: Spark
+Anio: 2017
+Kilometraje: 61000
+Propietario: Luis Diaz
+Cedula: V-20333444
+Telefono: 0412-3334444
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario (parcial)
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: 
+--- LISTADO DE MECANICOS ---
+ID: 1 | Nombre: Jose Perez | Cedula: V-14223344 | Especialidad: MOTOR | Ordenes ABIERTAS: 1 [ACTIVO]
+ID: 2 | Nombre: Ana Villalobos | Cedula: V-19887766 | Especialidad: FRENOS | Ordenes ABIERTAS: 1 [ACTIVO]
+ID: 3 | Nombre: Luis Fuenmayor | Cedula: V-21554433 | Especialidad: ELECTRICIDAD | Ordenes ABIERTAS: 2 [ACTIVO]
+ID: 4 | Nombre: Pedro Socorro | Cedula: V-17665544 | Especialidad: GENERAL | Ordenes ABIERTAS: 0 [BAJA]
+ID: 5 | Nombre: Pedro Rojas | Cedula: V-15444555 | Especialidad: MOTOR | Ordenes ABIERTAS: 0 [ACTIVO]
+ID: 6 | Nombre: Marta Perez | Cedula: V-16555666 | Especialidad: FRENOS | Ordenes ABIERTAS: 0 [ACTIVO]
+
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- INVENTARIO DE REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto por ID, codigo o nombre (parcial)
+3. Registrar entrada de mercancia
+4. Cambiar precio de repuesto
+5. Eliminar repuesto
+6. Listar repuestos activos
+0. Volver
+Seleccione una opcion: 
+--- LISTADO DE REPUESTOS ACTIVOS ---
+ID: 1 | Codigo: REP-001 | Nombre: Filtro de aceite | Marca: Toyota | Precio: $14.50 | Stock: 32 (Minimo: 8)
+ID: 2 | Codigo: REP-002 | Nombre: Pastillas de freno delanteras | Marca: Brembo | Precio: $38.00 | Stock: 21 (Minimo: 6)
+ID: 3 | Codigo: REP-003 | Nombre: Bujias iridio (juego) | Marca: NGK | Precio: $28.00 | Stock: 28 (Minimo: 6)
+ID: 4 | Codigo: REP-004 | Nombre: Bateria 12V 800A | Marca: Duncan | Precio: $95.00 | Stock: 13 (Minimo: 4)
+ID: 5 | Codigo: REP-005 | Nombre: Correa de distribucion | Marca: Gates | Precio: $45.00 | Stock: 17 (Minimo: 5)
+ID: 6 | Codigo: REP-006 | Nombre: Disco de freno ventilado | Marca: TRW | Precio: $52.00 | Stock: 14 (Minimo: 4)
+ID: 7 | Codigo: REP-007 | Nombre: Amortiguador delantero | Marca: KYB | Precio: $68.00 | Stock: 12 (Minimo: 4)
+ID: 8 | Codigo: REP-008 | Nombre: Bomba de agua | Marca: Aisin | Precio: $58.00 | Stock: 11 (Minimo: 3)
+ID: 9 | Codigo: REP-009 | Nombre: Sensor de oxigeno | Marca: Bosch | Precio: $42.00 | Stock: 18 (Minimo: 5)
+ID: 10 | Codigo: REP-010 | Nombre: Aceite sintetico 5W-30 (4L) | Marca: Mobil | Precio: $36.00 | Stock: 26 (Minimo: 6)
+ID: 11 | Codigo: REP-011 | Nombre: Filtro de aire motor | Marca: Mann | Precio: $16.00 | Stock: 23 (Minimo: 6)
+ID: 12 | Codigo: REP-012 | Nombre: Liquido de frenos DOT4 | Marca: Castrol | Precio: $11.50 | Stock: 27 (Minimo: 6)
+ID: 13 | Codigo: P-001 | Nombre: Filtro Aceite Prueba | Marca: Bosch | Precio: $12.50 | Stock: 20 (Minimo: 5)
+ID: 14 | Codigo: P-002 | Nombre: Pastillas Freno Prueba | Marca: Brembo | Precio: $35.00 | Stock: 15 (Minimo: 4)
+ID: 15 | Codigo: P-003 | Nombre: Bujia Iridium Prueba | Marca: NGK | Precio: $10.00 | Stock: 30 (Minimo: 6)
+ID: 16 | Codigo: P-004 | Nombre: Aceite 10W40 Prueba | Marca: Mobil | Precio: $28.00 | Stock: 25 (Minimo: 5)
+
+--- INVENTARIO DE REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto por ID, codigo o nombre (parcial)
+3. Registrar entrada de mercancia
+4. Cambiar precio de repuesto
+5. Eliminar repuesto
+6. Listar repuestos activos
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+Saliendo del sistema...

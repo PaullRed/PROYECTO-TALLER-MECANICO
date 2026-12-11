@@ -1,0 +1,369 @@
+
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: ------------------------------------------------------------
+ID: 1 [ACTIVO]
+Placa: AB123CD
+Marca: Toyota
+Modelo: Corolla
+Anio: 2018
+Kilometraje: 65000 km
+Propietario: Carlos Mendez
+Cedula: V-18452100
+Telefono: 0414-5550101
+------------------------------------------------------------
+ID: 2 [ACTIVO]
+Placa: EF456GH
+Marca: Chevrolet
+Modelo: Aveo
+Anio: 2015
+Kilometraje: 92000 km
+Propietario: Maria Rondón
+Cedula: V-20114890
+Telefono: 0424-5550102
+------------------------------------------------------------
+ID: 3 [ACTIVO]
+Placa: IJ789KL
+Marca: Ford
+Modelo: Fiesta
+Anio: 2019
+Kilometraje: 48000 km
+Propietario: Jose Chirinos
+Cedula: V-16987321
+Telefono: 0412-5550103
+------------------------------------------------------------
+ID: 4 [ACTIVO]
+Placa: MN012OP
+Marca: Hyundai
+Modelo: Tucson
+Anio: 2021
+Kilometraje: 31000 km
+Propietario: Laura Fuenmayor
+Cedula: V-22345987
+Telefono: 0416-5550104
+------------------------------------------------------------
+ID: 5 [ACTIVO]
+Placa: QR345ST
+Marca: Nissan
+Modelo: Sentra
+Anio: 2017
+Kilometraje: 78000 km
+Propietario: Carlos Urdaneta
+Cedula: V-19002341
+Telefono: 0414-5550105
+------------------------------------------------------------
+ID: 6 [ACTIVO]
+Placa: UV678WX
+Marca: Kia
+Modelo: Rio
+Anio: 2020
+Kilometraje: 54000 km
+Propietario: Elena Briceño
+Cedula: V-24876123
+Telefono: 0424-5550106
+------------------------------------------------------------
+ID: 7 [ACTIVO]
+Placa: YZ901AB
+Marca: Jeep
+Modelo: Cherokee
+Anio: 2016
+Kilometraje: 110000 km
+Propietario: Andres Villalobos
+Cedula: V-15678432
+Telefono: 0412-5550107
+------------------------------------------------------------
+ID: 8 [ACTIVO]
+Placa: CD234EF
+Marca: Mazda
+Modelo: 3
+Anio: 2022
+Kilometraje: 22500 km
+Propietario: Sofia Morales
+Cedula: V-26123789
+Telefono: 0416-5550108
+------------------------------------------------------------
+ID: 9 [ACTIVO]
+Placa: PRU101
+Marca: Toyota
+Modelo: Yaris
+Anio: 2018
+Kilometraje: 50000 km
+Propietario: Carlos Silva
+Cedula: V-18111222
+Telefono: 0414-1112222
+------------------------------------------------------------
+ID: 10 [ACTIVO]
+Placa: PRU102
+Marca: Ford
+Modelo: Fiesta
+Anio: 2019
+Kilometraje: 42000 km
+Propietario: Ana Gomez
+Cedula: V-19222333
+Telefono: 0424-2223333
+------------------------------------------------------------
+ID: 11 [ACTIVO]
+Placa: PRU103
+Marca: Chevrolet
+Modelo: Spark
+Anio: 2017
+Kilometraje: 61000 km
+Propietario: Luis Diaz
+Cedula: V-20333444
+Telefono: 0412-3334444
+Vehiculos activos: 11
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario
+3. Actualizar vehiculo
+4. Eliminar vehiculo (baja logica)
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: 
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: ------------------------------------------------------------
+ID: 1 [ACTIVO]
+Nombre: Jose Perez
+Cedula: V-14223344
+Especialidad: MOTOR
+Fecha de ingreso: 2022-01-15
+Ordenes ABIERTAS: 1
+------------------------------------------------------------
+ID: 2 [ACTIVO]
+Nombre: Ana Villalobos
+Cedula: V-19887766
+Especialidad: FRENOS
+Fecha de ingreso: 2023-03-10
+Ordenes ABIERTAS: 1
+------------------------------------------------------------
+ID: 3 [ACTIVO]
+Nombre: Luis Fuenmayor
+Cedula: V-21554433
+Especialidad: ELECTRICIDAD
+Fecha de ingreso: 2023-08-01
+Ordenes ABIERTAS: 2
+------------------------------------------------------------
+ID: 4 [BAJA]
+Nombre: Pedro Socorro
+Cedula: V-17665544
+Especialidad: GENERAL
+Fecha de ingreso: 2021-11-20
+Ordenes ABIERTAS: 0
+------------------------------------------------------------
+ID: 5 [ACTIVO]
+Nombre: Pedro Rojas
+Cedula: V-15444555
+Especialidad: MOTOR
+Fecha de ingreso: 2024-01-10
+Ordenes ABIERTAS: 0
+------------------------------------------------------------
+ID: 6 [ACTIVO]
+Nombre: Marta Perez
+Cedula: V-16555666
+Especialidad: FRENOS
+Fecha de ingreso: 2024-02-15
+Ordenes ABIERTAS: 0
+Registros historicos de mecanicos: 6
+
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: 
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+--- INVENTARIO DE REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto por ID, codigo o nombre
+3. Registrar entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos activos
+0. Volver
+Seleccione una opcion: ------------------------------------------------------------
+ID: 1 [ACTIVO]
+Codigo: REP-001
+Nombre: Filtro de aceite
+Marca: Toyota
+Precio actual: $14.50
+Stock: 32 (minimo: 8)
+------------------------------------------------------------
+ID: 2 [ACTIVO]
+Codigo: REP-002
+Nombre: Pastillas de freno delanteras
+Marca: Brembo
+Precio actual: $38.00
+Stock: 21 (minimo: 6)
+------------------------------------------------------------
+ID: 3 [ACTIVO]
+Codigo: REP-003
+Nombre: Bujias iridio (juego)
+Marca: NGK
+Precio actual: $28.00
+Stock: 28 (minimo: 6)
+------------------------------------------------------------
+ID: 4 [ACTIVO]
+Codigo: REP-004
+Nombre: Bateria 12V 800A
+Marca: Duncan
+Precio actual: $95.00
+Stock: 13 (minimo: 4)
+------------------------------------------------------------
+ID: 5 [ACTIVO]
+Codigo: REP-005
+Nombre: Correa de distribucion
+Marca: Gates
+Precio actual: $45.00
+Stock: 17 (minimo: 5)
+------------------------------------------------------------
+ID: 6 [ACTIVO]
+Codigo: REP-006
+Nombre: Disco de freno ventilado
+Marca: TRW
+Precio actual: $52.00
+Stock: 14 (minimo: 4)
+------------------------------------------------------------
+ID: 7 [ACTIVO]
+Codigo: REP-007
+Nombre: Amortiguador delantero
+Marca: KYB
+Precio actual: $68.00
+Stock: 12 (minimo: 4)
+------------------------------------------------------------
+ID: 8 [ACTIVO]
+Codigo: REP-008
+Nombre: Bomba de agua
+Marca: Aisin
+Precio actual: $58.00
+Stock: 11 (minimo: 3)
+------------------------------------------------------------
+ID: 9 [ACTIVO]
+Codigo: REP-009
+Nombre: Sensor de oxigeno
+Marca: Bosch
+Precio actual: $42.00
+Stock: 18 (minimo: 5)
+------------------------------------------------------------
+ID: 10 [ACTIVO]
+Codigo: REP-010
+Nombre: Aceite sintetico 5W-30 (4L)
+Marca: Mobil
+Precio actual: $36.00
+Stock: 26 (minimo: 6)
+------------------------------------------------------------
+ID: 11 [ACTIVO]
+Codigo: REP-011
+Nombre: Filtro de aire motor
+Marca: Mann
+Precio actual: $16.00
+Stock: 23 (minimo: 6)
+------------------------------------------------------------
+ID: 12 [ACTIVO]
+Codigo: REP-012
+Nombre: Liquido de frenos DOT4
+Marca: Castrol
+Precio actual: $11.50
+Stock: 27 (minimo: 6)
+------------------------------------------------------------
+ID: 13 [ACTIVO]
+Codigo: P-001
+Nombre: Filtro Aceite Prueba
+Marca: Bosch
+Precio actual: $12.50
+Stock: 20 (minimo: 5)
+------------------------------------------------------------
+ID: 14 [ACTIVO]
+Codigo: P-002
+Nombre: Pastillas Freno Prueba
+Marca: Brembo
+Precio actual: $35.00
+Stock: 15 (minimo: 4)
+------------------------------------------------------------
+ID: 15 [ACTIVO]
+Codigo: P-003
+Nombre: Bujia Iridium Prueba
+Marca: NGK
+Precio actual: $10.00
+Stock: 30 (minimo: 6)
+------------------------------------------------------------
+ID: 16 [ACTIVO]
+Codigo: P-004
+Nombre: Aceite 10W40 Prueba
+Marca: Mobil
+Precio actual: $28.00
+Stock: 25 (minimo: 5)
+Repuestos activos: 16
+
+--- INVENTARIO DE REPUESTOS ---
+1. Registrar repuesto
+2. Buscar repuesto por ID, codigo o nombre
+3. Registrar entrada de mercancia
+4. Cambiar precio
+5. Eliminar repuesto
+6. Listar repuestos activos
+0. Volver
+Seleccione una opcion: 
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+Saliendo del sistema...

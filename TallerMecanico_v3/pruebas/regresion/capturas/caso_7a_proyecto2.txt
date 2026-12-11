@@ -1,0 +1,97 @@
+
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- MANTENIMIENTO DEL SISTEMA ---
+1. Verificar integridad de archivos
+2. Crear respaldo (Backup)
+0. Volver
+Seleccione una opcion: Respaldo creado exitosamente en la carpeta: backup_2026-12-07_22-59/
+
+--- MANTENIMIENTO DEL SISTEMA ---
+1. Verificar integridad de archivos
+2. Crear respaldo (Backup)
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario (parcial)
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: Placa: Marca: Modelo: Anio: Kilometraje: Nombre del propietario: Cedula del propietario: Telefono del propietario: Desea guardar este registro? (S/N): Vehiculo registrado exitosamente con ID 9.
+
+--- GESTION DE VEHICULOS ---
+1. Registrar vehiculo
+2. Buscar vehiculo por ID, placa o propietario (parcial)
+3. Actualizar vehiculo
+4. Eliminar vehiculo
+5. Listar vehiculos activos
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- ORDENES DE SERVICIO ---
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+0. Volver
+Seleccione una opcion: ID del vehiculo: ID del mecanico: Kilometraje de ingreso: Descripcion de la falla: Fecha actual (YYYY-MM-DD): Orden abierta exitosamente con ID #11.
+
+--- ORDENES DE SERVICIO ---
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+Saliendo del sistema...

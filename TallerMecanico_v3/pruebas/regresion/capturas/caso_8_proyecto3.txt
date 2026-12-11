@@ -1,0 +1,84 @@
+
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+--- REPORTES ---
+1. Historial de vehiculo por placa
+2. Top 10 repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver
+Seleccione una opcion: Placa del vehiculo: ID: 1 [ACTIVO]
+Placa: AB123CD
+Marca: Toyota
+Modelo: Corolla
+Anio: 2018
+Kilometraje: 65000 km
+Propietario: Carlos Mendez
+Cedula: V-18452100
+Telefono: 0414-5550101
+------------------------------------------------------------
+Orden   Fecha       Mecanico                Estado      Total
+1       2026-10-01  Jose Perez              CERRADA     $201.50
+9       2026-11-03  Ana Villalobos          ANULADA     $144.00
+Total facturado en ordenes CERRADAS: $201.50
+
+--- REPORTES ---
+1. Historial de vehiculo por placa
+2. Top 10 repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver
+Seleccione una opcion: ------------------------------------------------------------
+#    Codigo        Repuesto                    Unidades
+1    REP-001       Filtro de aceite            3
+2    REP-002       Pastillas de freno delanter 2
+3    REP-006       Disco de freno ventilado    2
+4    REP-010       Aceite sintetico 5W-30 (4L) 2
+5    REP-011       Filtro de aire motor        2
+6    REP-012       Liquido de frenos DOT4      2
+7    REP-003       Bujias iridio (juego)       1
+8    REP-004       Bateria 12V 800A            1
+9    REP-005       Correa de distribucion      1
+10   REP-008       Bomba de agua               1
+
+--- REPORTES ---
+1. Historial de vehiculo por placa
+2. Top 10 repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver
+Seleccione una opcion: ------------------------------------------------------------
+Mecanico                  Ordenes     Mano obra     Repuestos         Total
+Jose Perez                      1         65.00        136.50        201.50
+Ana Villalobos                  1         55.00        217.50        272.50
+Luis Fuenmayor                  1         70.00        155.00        225.00
+Pedro Socorro (BAJA)            1         30.00        109.50        139.50
+
+--- REPORTES ---
+1. Historial de vehiculo por placa
+2. Top 10 repuestos mas utilizados
+3. Facturacion por mecanico
+0. Volver
+Seleccione una opcion: 
+============================================================
+              SISTEMA DE GESTION DE TALLER
+              Autoservicio El Lago
+============================================================
+1. Gestion de vehiculos
+2. Gestion de mecanicos
+3. Inventario de repuestos
+4. Ordenes de servicio
+5. Reportes
+6. Mantenimiento del sistema
+7. Datos del taller
+0. Salir
+Seleccione una opcion: 
+Saliendo del sistema...

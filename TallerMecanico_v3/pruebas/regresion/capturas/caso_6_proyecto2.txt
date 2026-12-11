@@ -1,0 +1,164 @@
+
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: Ingrese ID del mecanico a dar de baja: ERROR: Mecanico no encontrado, ya dado de baja o tiene ordenes ABIERTAS.
+
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- ORDENES DE SERVICIO ---
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+0. Volver
+Seleccione una opcion: ID de la orden a cerrar: Costo de mano de obra: Fecha de cierre (YYYY-MM-DD): Orden cerrada exitosamente.
+
+--- ORDENES DE SERVICIO ---
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: Ingrese ID del mecanico a dar de baja: Mecanico dado de baja exitosamente.
+
+--- GESTION DE MECANICOS ---
+1. Registrar mecanico
+2. Buscar mecanico por ID
+3. Dar de baja mecanico
+4. Listar todos los mecanicos
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+--- ORDENES DE SERVICIO ---
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+0. Volver
+Seleccione una opcion: ID de la orden: 
+========================================
+          ORDEN DE SERVICIO #1
+========================================
+Estado     : CERRADA
+Apertura   : 2026-10-01
+Cierre     : 2026-10-02
+Vehiculo   : AB123CD - Toyota Corolla 2018 (65100 km)
+Dueno      : Carlos Mendez
+Mecanico   : Jose Perez (MOTOR, BAJA)
+Falla      : Afinacion mayor y revision
+----------------------------------------
+Codigo    Repuesto                   Cant    P.Unit     Total
+----------------------------------------
+REP-001   Filtro de aceite              1     14.50     14.50
+REP-003   Bujias iridio (juego)         1     28.00     28.00
+REP-010   Aceite sintetico 5W-30 (4L)     1     36.00     36.00
+REP-011   Filtro de aire motor          1     16.00     16.00
+REP-009   Sensor de oxigeno             1     42.00     42.00
+----------------------------------------
+                             Repuestos: $    136.50
+                          Mano de obra: $     65.00
+                                 TOTAL: $    201.50
+========================================
+
+
+--- ORDENES DE SERVICIO ---
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+0. Volver
+Seleccione una opcion: ID del vehiculo: ID del mecanico: Kilometraje de ingreso: Descripcion de la falla: Fecha actual (YYYY-MM-DD): ERROR: No se pudo abrir la orden.
+
+--- ORDENES DE SERVICIO ---
+1. Abrir orden
+2. Agregar repuesto a orden
+3. Quitar repuesto de orden
+4. Cerrar orden
+5. Anular orden
+6. Ver detalle de orden
+0. Volver
+Seleccione una opcion: 
+========================================
+      SISTEMA DE GESTION DE TALLER
+      Taller: Autoservicio El Lago
+========================================
+1. Gestion de Vehiculos
+2. Gestion de Mecanicos
+3. Inventario de Repuestos
+4. Ordenes de Servicio
+5. Reportes
+6. Mantenimiento
+0. Salir
+Seleccione una opcion: 
+Saliendo del sistema...
