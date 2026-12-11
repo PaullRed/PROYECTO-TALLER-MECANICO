@@ -1,0 +1,7 @@
+Archivo | SHA-256
+--- | ---
+`vehiculos.bin` | `97e7f3508e193f5c45294f433545bd53abdb8a4b0f9178c824c52e09fc00c73d`
+`mecanicos.bin` | `1e2c24f9722ed874c8747556ec718ddb31ebc2dc9bbfe530d5e10fd04c603769`
+`repuestos.bin` | `86be6312dac940f1f7da5596047acd6c572d1586f6a20156654391f49b4b2f0c`
+`ordenes.bin` | `6088ea12bf090d9fead081213744c4a433be92fedf115f0fcac7c3e9b5ae878c`
+`taller.bin` | `a543b764e3525d9996c8f52c7b78e43ceef115aad36f180c3592569a5d373516`
