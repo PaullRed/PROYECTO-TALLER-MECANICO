@@ -1,0 +1,81 @@
+--- /mnt/data/revision_final/full_cases/case7_v2/caso_7b.txt	2026-12-07 22:59:29.669624710 +0000
++++ /mnt/data/revision_final/full_cases/case7_v3/caso_7b.txt	2026-12-07 22:59:29.676551466 +0000
+@@ -1,45 +1,48 @@
+ 
+-========================================
+-      SISTEMA DE GESTION DE TALLER
+-      Taller: Autoservicio El Lago
+-========================================
+-1. Gestion de Vehiculos
+-2. Gestion de Mecanicos
+-3. Inventario de Repuestos
+-4. Ordenes de Servicio
++============================================================
++              SISTEMA DE GESTION DE TALLER
++              Autoservicio El Lago
++============================================================
++1. Gestion de vehiculos
++2. Gestion de mecanicos
++3. Inventario de repuestos
++4. Ordenes de servicio
+ 5. Reportes
+-6. Mantenimiento
++6. Mantenimiento del sistema
++7. Datos del taller
+ 0. Salir
+ Seleccione una opcion: 
+ --- MANTENIMIENTO DEL SISTEMA ---
+-1. Verificar integridad de archivos
+-2. Crear respaldo (Backup)
++1. Verificar integridad
++2. Crear backup
+ 0. Volver
+-Seleccione una opcion: ROTO: Orden #11 apunta al vehiculo ID 9 (no existe en vehiculos.bin)
+-
+-REPORTE DE INTEGRIDAD DEL SISTEMA
+-Vehiculos verificados : 8
+-Mecanicos verificados : 4
++Seleccione una opcion: 
++--- REPORTE DE INTEGRIDAD ---
++Vehiculos verificados: 8
++Mecanicos verificados: 4
+ Repuestos verificados: 12
+-Ordenes verificadas   : 11
+-Problemas encontrados : 1
+-Estado: SISTEMA CON ERRORES
++Ordenes verificadas: 11
++Problemas encontrados: 1
++ROTO: Orden #11 apunta a un vehiculo inexistente (ID 9)
++Estado: REQUIERE REVISION
++La verificacion informa; no repara los archivos automaticamente.
+ 
+ --- MANTENIMIENTO DEL SISTEMA ---
+-1. Verificar integridad de archivos
+-2. Crear respaldo (Backup)
++1. Verificar integridad
++2. Crear backup
+ 0. Volver
+ Seleccione una opcion: 
+-========================================
+-      SISTEMA DE GESTION DE TALLER
+-      Taller: Autoservicio El Lago
+-========================================
+-1. Gestion de Vehiculos
+-2. Gestion de Mecanicos
+-3. Inventario de Repuestos
+-4. Ordenes de Servicio
++============================================================
++              SISTEMA DE GESTION DE TALLER
++              Autoservicio El Lago
++============================================================
++1. Gestion de vehiculos
++2. Gestion de mecanicos
++3. Inventario de repuestos
++4. Ordenes de servicio
+ 5. Reportes
+-6. Mantenimiento
++6. Mantenimiento del sistema
++7. Datos del taller
+ 0. Salir
+ Seleccione una opcion: 
+ Saliendo del sistema...

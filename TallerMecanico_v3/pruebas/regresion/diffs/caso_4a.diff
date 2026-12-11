@@ -1,0 +1,268 @@
+--- /mnt/data/revision_final/full_cases/case4_v2/caso_4a.txt	2026-12-07 22:59:29.632231321 +0000
++++ /mnt/data/revision_final/full_cases/case4_v3/caso_4a.txt	2026-12-07 22:59:29.642994515 +0000
+@@ -1,195 +1,197 @@
+ 
+-========================================
+-      SISTEMA DE GESTION DE TALLER
+-      Taller: Autoservicio El Lago
+-========================================
+-1. Gestion de Vehiculos
+-2. Gestion de Mecanicos
+-3. Inventario de Repuestos
+-4. Ordenes de Servicio
++============================================================
++              SISTEMA DE GESTION DE TALLER
++              Autoservicio El Lago
++============================================================
++1. Gestion de vehiculos
++2. Gestion de mecanicos
++3. Inventario de repuestos
++4. Ordenes de servicio
+ 5. Reportes
+-6. Mantenimiento
++6. Mantenimiento del sistema
++7. Datos del taller
+ 0. Salir
+ Seleccione una opcion: 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID del vehiculo: ID del mecanico: Kilometraje de ingreso: Descripcion de la falla: Fecha actual (YYYY-MM-DD): Orden abierta exitosamente con ID #1.
++Seleccione una opcion: ID del vehiculo: ID del mecanico: Kilometraje de ingreso: Descripcion de la falla: Fecha de apertura (AAAA-MM-DD): Orden abierta con ID #1.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+ Seleccione una opcion: 
+-========================================
+-      SISTEMA DE GESTION DE TALLER
+-      Taller: Autoservicio El Lago
+-========================================
+-1. Gestion de Vehiculos
+-2. Gestion de Mecanicos
+-3. Inventario de Repuestos
+-4. Ordenes de Servicio
++============================================================
++              SISTEMA DE GESTION DE TALLER
++              Autoservicio El Lago
++============================================================
++1. Gestion de vehiculos
++2. Gestion de mecanicos
++3. Inventario de repuestos
++4. Ordenes de servicio
+ 5. Reportes
+-6. Mantenimiento
++6. Mantenimiento del sistema
++7. Datos del taller
+ 0. Salir
+ Seleccione una opcion: 
+ Saliendo del sistema...

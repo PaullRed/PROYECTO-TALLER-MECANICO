@@ -1,0 +1,112 @@
+--- /mnt/data/revision_final/full_cases/case3_v2/caso_3b.txt	2026-12-07 22:59:29.612035094 +0000
++++ /mnt/data/revision_final/full_cases/case3_v3/caso_3b.txt	2026-12-07 22:59:29.622493579 +0000
+@@ -1,75 +1,77 @@
+ 
+-========================================
+-      SISTEMA DE GESTION DE TALLER
+-      Taller: Autoservicio El Lago
+-========================================
+-1. Gestion de Vehiculos
+-2. Gestion de Mecanicos
+-3. Inventario de Repuestos
+-4. Ordenes de Servicio
++============================================================
++              SISTEMA DE GESTION DE TALLER
++              Autoservicio El Lago
++============================================================
++1. Gestion de vehiculos
++2. Gestion de mecanicos
++3. Inventario de repuestos
++4. Ordenes de servicio
+ 5. Reportes
+-6. Mantenimiento
++6. Mantenimiento del sistema
++7. Datos del taller
+ 0. Salir
+ Seleccione una opcion: 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado a la orden exitosamente.
++Seleccione una opcion: ID de la orden: ID del repuesto: Cantidad: Repuesto agregado; stock descontado.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden: ID del repuesto a quitar: Repuesto removido de la orden y stock devuelto.
++Seleccione una opcion: ID de la orden: ID del repuesto que desea quitar: Linea retirada y unidades devueltas al inventario.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+-Seleccione una opcion: ID de la orden a cerrar: Costo de mano de obra: Fecha de cierre (YYYY-MM-DD): Orden cerrada exitosamente.
++Seleccione una opcion: ID de la orden: Costo de mano de obra: Fecha de cierre (AAAA-MM-DD): Orden cerrada.
+ 
+ --- ORDENES DE SERVICIO ---
+ 1. Abrir orden
+-2. Agregar repuesto a orden
+-3. Quitar repuesto de orden
++2. Agregar repuesto
++3. Quitar repuesto
+ 4. Cerrar orden
+ 5. Anular orden
+ 6. Ver detalle de orden
+ 0. Volver
+ Seleccione una opcion: 
+-========================================
+-      SISTEMA DE GESTION DE TALLER
+-      Taller: Autoservicio El Lago
+-========================================
+-1. Gestion de Vehiculos
+-2. Gestion de Mecanicos
+-3. Inventario de Repuestos
+-4. Ordenes de Servicio
++============================================================
++              SISTEMA DE GESTION DE TALLER
++              Autoservicio El Lago
++============================================================
++1. Gestion de vehiculos
++2. Gestion de mecanicos
++3. Inventario de repuestos
++4. Ordenes de servicio
+ 5. Reportes
+-6. Mantenimiento
++6. Mantenimiento del sistema
++7. Datos del taller
+ 0. Salir
+ Seleccione una opcion: 
+ Saliendo del sistema...
