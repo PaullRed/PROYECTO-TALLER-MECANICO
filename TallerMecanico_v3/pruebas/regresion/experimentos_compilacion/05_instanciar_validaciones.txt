@@ -1,0 +1,11 @@
+/mnt/data/revision_final/experimentos/validaciones/prueba.cpp: In function 'int main()':
+/mnt/data/revision_final/experimentos/validaciones/prueba.cpp:2:38: error: use of deleted function 'taller_v3::Validaciones::Validaciones()'
+    2 | int main() { taller_v3::Validaciones v; (void)v; }
+      |                                      ^
+In file included from /mnt/data/revision_final/experimentos/validaciones/prueba.cpp:1:
+./TallerMecanico_v3/utilidades/Validaciones.hpp:12:5: note: declared here
+   12 |     Validaciones() = delete;
+      |     ^~~~~~~~~~~~
+/mnt/data/revision_final/experimentos/validaciones/prueba.cpp:2:38: note: use '-fdiagnostics-all-candidates' to display considered candidates
+    2 | int main() { taller_v3::Validaciones v; (void)v; }
+      |                                      ^

@@ -1,0 +1,4 @@
+In file included from vehiculos/Vehiculo.cpp:1:
+vehiculos/Vehiculo.hpp:108:53: error: static assertion failed: Vehiculo debe ser trivialmente copiable para la persistencia binaria
+  108 | static_assert(std::is_trivially_copyable<Vehiculo>::value,
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~

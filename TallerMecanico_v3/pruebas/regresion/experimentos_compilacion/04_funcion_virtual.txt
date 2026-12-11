@@ -1,0 +1,12 @@
+In file included from vehiculos/Vehiculo.cpp:1:
+vehiculos/Vehiculo.hpp:99:32: error: static assertion failed: Vehiculo debe conservar el tamano del registro del Proyecto 2
+   99 | static_assert(sizeof(Vehiculo) == sizeof(compatibilidad_v2::VehiculoLayout),
+      |               ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+vehiculos/Vehiculo.hpp:99:32: note: the comparison reduces to '(296 == 288)'
+vehiculos/Vehiculo.hpp:104:32: error: static assertion failed: Vehiculo no ocupa los 288 bytes documentados en el Proyecto 2
+  104 | static_assert(sizeof(Vehiculo) == 288,
+      |               ~~~~~~~~~~~~~~~~~^~~~~~
+vehiculos/Vehiculo.hpp:104:32: note: the comparison reduces to '(296 == 288)'
+vehiculos/Vehiculo.hpp:108:53: error: static assertion failed: Vehiculo debe ser trivialmente copiable para la persistencia binaria
+  108 | static_assert(std::is_trivially_copyable<Vehiculo>::value,
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
